@@ -1,4 +1,4 @@
-package com.example.myapplication
+package com.dellarosa.droidcheck
 
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge

@@ -1,4 +1,4 @@
-package com.example.myapplication
+package com.dellarosa.droidcheck
 
 import org.junit.Test
 

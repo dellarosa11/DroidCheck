@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.myapplication"
+    namespace = "com.dellarosa.droidcheck"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.myapplication"
+        applicationId = "com.dellarosa.droidcheck"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
