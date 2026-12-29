@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.DroidCheck">
         <activity
-            android:name=".MainActivity"
+            android:name=".presentation.device.MainActivity"
             android:exported="true"
             android:screenOrientation="portrait"
             >

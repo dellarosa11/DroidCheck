@@ -1,22 +1,21 @@
-package com.dellarosa.droidcheck
+package com.dellarosa.droidcheck.presentation.device
 
 import android.os.Bundle
 import BatteryRepositoryImpl
-import android.util.Log
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
+import android.widget.TextView
+import com.dellarosa.droidcheck.R
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
+        // Display battery percentage
         val batteryRepository = BatteryRepositoryImpl(applicationContext)
-
         val percentage = batteryRepository.getBatteryPercentage()
-
-        Log.d("BATTERY", "Battery percentage: $percentage%")
+        val batteryText = findViewById<TextView>(R.id.tvBatteryPercentage)
+        batteryText.text = percentage?.let { "Battery: $it%" } ?: "Battery: N/A"
 
 
     }
